@@ -1,0 +1,9 @@
+[data-theme="light"] {
+  --color-bg: #f5faf6;
+  --color-bg-soft: #eef6f0;
+  --color-surface: #ffffff;
+  --color-surface-2: #f0f7f2;
+  --color-border: rgba(0, 0, 0, 0.08);
+  --text-main: #07100d;
+  --text-soft: #4a5a51;
+}

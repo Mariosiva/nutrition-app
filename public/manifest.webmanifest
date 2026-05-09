@@ -1,0 +1,20 @@
+{
+  "name": "NutriTrack Sergio",
+  "short_name": "NutriTrack",
+  "description": "PWA de nutrición, planificación, recetas, progreso corporal y compras.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06110d",
+  "theme_color": "#06110d",
+  "categories": ["health", "fitness", "food", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/nutritrack-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

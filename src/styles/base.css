@@ -1,0 +1,31 @@
+body {
+  font-family: var(--font-main);
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at top left, rgba(124, 255, 155, 0.18), transparent 32rem),
+    radial-gradient(circle at top right, rgba(138, 215, 255, 0.12), transparent 28rem),
+    var(--color-bg);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  color: inherit;
+}
+
+.muted {
+  color: var(--text-soft);
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}

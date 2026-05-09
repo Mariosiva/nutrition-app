@@ -1,0 +1,35 @@
+:root {
+  --color-bg: #07100d;
+  --color-bg-soft: #0b1712;
+  --color-surface: #101b17;
+  --color-surface-2: #15231e;
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  --color-primary: #7cff9b;
+  --color-primary-strong: #2fe66d;
+  --color-secondary: #8ad7ff;
+
+  --color-warning: #ffd166;
+  --color-danger: #ff6b6b;
+  --color-muted: #9aa7a0;
+
+  --text-main: #f4fff8;
+  --text-soft: #b8c7bf;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --shadow-card: 0 18px 60px rgba(0, 0, 0, 0.28);
+  --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.18);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --font-main: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
